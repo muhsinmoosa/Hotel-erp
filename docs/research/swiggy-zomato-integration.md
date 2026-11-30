@@ -43,6 +43,12 @@ Watch out: on Zomato, **each menu-add call briefly takes the restaurant out of s
 
 **Avoid** scraping, or third-party "unofficial" Swiggy/Zomato APIs. They break the platforms' terms and can get the restaurant delisted.
 
+## UrbanPiper pricing (as of Nov 2026)
+UrbanPiper publishes **no public pricing**. Every customer gets a custom quote based on outlet count, modules and order volume. Third-party estimates (unverified, and they disagree):
+- Integration hub (Swiggy/Zomato): about **₹800–₹2,500 per outlet per month** in one comparison, and **₹3,500–₹6,500 per outlet per month** in another.
+- Meraki (own ordering website): about ₹4,500 per month, or ₹9,000 per month with apps (2022 figure, likely outdated).
+- Ask also whether API access for a third-party POS/ERP like ours is priced separately from their restaurant plans.
+
 ## Prerequisites for the restaurant (any option)
 - Active Swiggy and Zomato merchant listings: FSSAI licence, GST, PAN, bank account. Expect about 1–2 weeks of verification per platform.
 - A public HTTPS endpoint for webhooks, with signature or auth verification.
@@ -86,4 +92,5 @@ Key design points:
 - UrbanPiper developer tools: https://api-docs.urbanpiper.com/downstream/getting-started/developer-tools
 - UrbanPiper store actions: https://urbanpiper.helpjuice.com/55452-faqs/store-actions-api
 - Odoo + UrbanPiper setup: https://www.odoo.com/documentation/19.0/applications/sales/point_of_sale/restaurant/urban_piper.html
+- UrbanPiper pricing estimates: https://servyn.in/vs/urbanpiper/, https://swadeshiapps.com/business/urbanpiper, https://yourstory.com/2022/06/bengaluru-b2b-startup-urbanpiper-zomato-swiggy
 - Zomato PHP SDK (community): https://packagist.org/packages/tims/zomato-pos-php-sdk
